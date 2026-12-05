@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Personal scan data (your own devices' MAC addresses)
+**/known_devices.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
